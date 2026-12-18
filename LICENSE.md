@@ -1,11 +1,11 @@
-Jingle Bells con campanas, de @ravalmes
+Carrillón con Pío (Los pollitos dicen, María tenía un corderito, Debajo de un botón y Oda a la alegría), de @ravalmes
 
-Licencia: Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)
-https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
+Licencia: Creative Commons Atribución-NoComercial-SinObraDerivada 4.0 Internacional (CC BY-NC-ND 4.0)
+https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
 
-Puedes compartirlo y adaptarlo si:
-- Nombras a @ravalmes, enlazas la licencia e indicas si has hecho cambios.
-- No lo usas con fines comerciales.
-- Compartes tus adaptaciones con esta misma licencia.
+Puedes copiarlo y compartirlo, tal cual, si:
+- Nombras a @ravalmes y enlazas la licencia.
+- No lo usas con fines comerciales (no se puede vender).
+- No lo modificas ni creas versiones nuevas a partir de él.
 
-La licencia no incluye el avatar (Bitmoji) ni material de terceros. La melodía y la letra de Jingle Bells son de dominio público.
+La licencia no incluye el avatar (Bitmoji) ni el material de terceros. Las melodías son canciones tradicionales y de dominio público.
